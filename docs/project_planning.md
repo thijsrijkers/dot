@@ -16,7 +16,7 @@ Use a persistent host key so clients don’t get “host key changed” warnings
 
 Serve health over a local unix socket, so nothing new is exposed on the network.
 
-4. Supervisor (supervise)
+4. Supervisor (supervise) [✓]
 
 Start the server as a child process.
 Check health every few seconds via the socket and a test connection to the SSH port.
